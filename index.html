@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UXSSEM — Houssam Jeddi</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Inter+Tight:wght@800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="logo" href="#">UXSSEM</a>
+    <nav class="nav-links" id="nav-links">
+      <a href="#work">Featured</a>
+      <a href="#frames">Gallery</a>
+      <a href="#contact">Book a Session</a>
+    </nav>
+    <button class="menu" id="menu-btn" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-top">
+        <span class="badge">Model / Creator</span>
+        <h1>HOUSSAM <span>JEDDI</span></h1>
+        <p>I model for brands, photographers and creators. Available for shoots. Let's make something real together.</p>
+
+        <div class="buttons">
+          <a class="btn dark" href="#frames">View my work ↓</a>
+          <a class="btn light" href="#contact">Book a session</a>
+        </div>
+      </div>
+
+      <div class="photos" id="work">
+        <figure class="polaroid p1">
+          <img src="images/night.jpeg" alt="Night">
+          <figcaption>Night</figcaption>
+        </figure>
+        <figure class="polaroid p2">
+          <img src="images/rooftop.jpeg" alt="Rooftop">
+          <figcaption>Rooftop</figcaption>
+        </figure>
+        <figure class="polaroid p3">
+          <img src="images/studio.jpeg" alt="Studio">
+          <figcaption>Studio</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="frames" id="frames">
+      <div class="frames-header">
+        <h2>SELECTED <span>FRAMES</span></h2>
+        <p class="frames-text">A few of my favorite shots. Filter by vibe or tap a photo to see it bigger.</p>
+      </div>
+
+      <div class="filters" id="filters"></div>
+      <div class="frames-grid" id="frames-grid"></div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="contact-card">
+        <span class="badge">Available for Shoots</span>
+        <h2>LET'S WORK <span>TOGETHER</span></h2>
+        <p>Based in Morocco. DM on Instagram for lookbooks, campaigns, and creative shoots.</p>
+        <div class="buttons">
+          <a class="btn dark" href="https://instagram.com/uxssem" target="_blank" rel="noopener">Instagram @uxssem ↗</a>
+          <a class="btn light" href="#work">Back to top ↑</a>
+        </div>
+      </div>
+    </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox">
+    <img id="lightbox-img" alt="">
+  </div>
+
+  <script src="photos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
