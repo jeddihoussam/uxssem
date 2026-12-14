@@ -18,4 +18,6 @@ const photos = [
   { file: "worstwear5.jpeg",  cat: "worstwear", title: "Worstwear 5" },
   { file: "worstwear6.jpeg",  cat: "worstwear", title: "Worstwear 6" },
   { file: "worstwear7.jpeg",  cat: "worstwear", title: "Worstwear 7" },
-];
+];{ file: "subculture1.jpeg", cat: "subculture", title: "Subculture 1" },
+  { file: "subculture2.jpeg", cat: "subculture", title: "Subculture 2" },
+  { file: "subculture3.jpeg", cat: "subculture", title: "Subculture 3" },
