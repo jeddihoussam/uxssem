@@ -20,5 +20,14 @@ const photos = [
   { file: "worstwear7.jpeg",  cat: "worstwear", title: "Worstwear 7" },
   { file: "subculture1.jpeg", cat: "subculture", title: "Subculture 1" },
   { file: "subculture2.jpeg", cat: "subculture", title: "Subculture 2" },
-  { file: "subculture3.jpeg", cat: "subculture", title: "Subculture 3" }
+  { file: "subculture3.jpeg", cat: "subculture", title: "Subculture 3" },
+  { file: "doseitrissinti1.jpeg", cat: "doseitrissinti", title: "Doseitrissinti 1" },
+  { file: "doseitrissinti2.jpeg", cat: "doseitrissinti", title: "Doseitrissinti 2" },
+  { file: "doseitrissinti3.jpeg", cat: "doseitrissinti", title: "Doseitrissinti 3" },
+  { file: "doseitrissinti4.jpeg", cat: "doseitrissinti", title: "Doseitrissinti 4" },
+  { file: "doseitrissinti5.jpeg", cat: "doseitrissinti", title: "Doseitrissinti 5" },
+  { file: "doseitrissinti6.jpeg", cat: "doseitrissinti", title: "Doseitrissinti 6" },
+  { file: "nocturne1.jpeg",   cat: "nocturne",  title: "Nocturne 1" },
+  { file: "nocturne2.jpeg",   cat: "nocturne",  title: "Nocturne 2" },
+  { file: "nocturne3.jpeg",   cat: "nocturne",  title: "Nocturne 3" }
 ];
